@@ -135,6 +135,7 @@ names(cov_layers) <- c("forest", "shrub", "urban","crops","grassland","water","e
 # next, incorporate elevation and climatic variables into the raster stack
 
 # read in elevation file
+# this file is not provided as it is too large to push to GitHub
 elevation <- raster("Spatial_files/Spatial_Covariates/elevation.tif")
 
 # read in weather variables

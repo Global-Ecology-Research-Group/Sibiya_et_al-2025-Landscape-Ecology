@@ -700,6 +700,7 @@ for (i in seq_len(nrow(priors))) {
 }
 
 # read in results
+# these results are not provided in the repository because they are too large to push
 priors_files <- list.files("Data/Intermediate_data/different_priors", full.name=TRUE)
 
 results <- lapply(priors_files, readRDS)
