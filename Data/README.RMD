@@ -1,0 +1,19 @@
+# Data Description
+
+**eBird_data:** This folder contains a file of all eBird checklists in Florida and a file of all checklists with Wild Turkey presence.  
+
+**broodsurvey_raw:** Raw Florida summer brood survey data. The first year (2019) had fewer observations and no coordinates. This data was sent to us by Juliana Ofalt from FWC.
+
+**broodsurvey_standardized:** Standardized Florida summer brood survey data. The protocol for the standardized surveys can be found at Florida Summer Brood Survey Data/Standardized_Wild_Turkey_Brood_Survey_Protocol.PDF. This data was sent to us by Juliana Ofalt from FWC.
+
+**eBird_w_covariates:** This is all the eBird hotspots in Florida with covariates on climate and habitat. The covariates are not finalized, and this data should only be used for testing occupancy modeling. 
+
+**eBird_Wild_Turkey_Observations:** This zip folder contains all eBird observations of Wild Turkey downloaded in Spring 2023. 
+
+**iNaturalist_Wild_Turkey_Observations:** This file contains all iNaturalist observations of Wild Turkey downloaded in Spring 2023. 
+
+**iNaturalist_Wild_Turkey_Observations_updated:** This file contains all iNaturalist observations between 2020 and 2023, downloaded on Nov 6, 2024 using GBIF. The DOI is GBIF.org (06 November 2024) GBIF Occurrence Download https://doi.org/10.15468/dl.67ecxt
+
+**snapshot_wturkey:** This file contains snapshot camera trap data on Wild Turkeys.
+
+**snapshot_wturkey_meta:** This file contains metadata on the snapshot camera trap data on Wild Turkeys.

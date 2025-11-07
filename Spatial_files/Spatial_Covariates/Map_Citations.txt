@@ -1,0 +1,7 @@
+Daily weather: 
+
+Copernicus Climate Change Service (C3S) (2017): ERA5: Fifth generation of ECMWF atmospheric reanalyses of the global climate. Copernicus Climate Change Service Climate Data Store (CDS), (11 Oct 2023), https://cds.climate.copernicus.eu/cdsapp#!/home. Accessed 11 Oct 2023 at https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_DAILY#description
+
+Habitat: 
+
+Dewitz, J., and U.S. Geological Survey, 2021, National Land Cover Database (NLCD) 2019 Products (ver. 2.0, June 2021): U.S. Geological Survey data release, doi:10.5066/P9KZCM54. Accessed 23 Oct 2023 at https://developers.google.com/earth-engine/datasets/catalog/USGS_NLCD_RELEASES_2019_REL_NLCD#description

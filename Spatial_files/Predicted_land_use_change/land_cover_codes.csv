@@ -1,0 +1,20 @@
+﻿Code,Group,Land_use_class,Recode_class
+0,water,natural water,
+1,water,canals,
+2,water,wetlands,
+3,protected,recreation,
+4,working/production,timber,crops
+5,working/production,grazing,crops
+6,working/production,pasture,crops
+7,working/production,cropland,crops
+8,working/production,barren,crops
+9,developed,parks,
+10,developed,"exurban, low density",
+11,developed,"exurban, high density",
+12,developed,suburban,urban
+13,developed,"urban, low density",urban
+14,developed,"urban, high density",urban
+15,developed,commerical,urban
+16,developed,industrial,urban
+17,developed,institutional,urban
+18,developed,transportation,urban
